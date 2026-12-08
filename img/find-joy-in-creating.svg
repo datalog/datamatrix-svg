@@ -11,16 +11,18 @@
 	<path id="c05" d="m22,7h-1v-1h1z"/>
 	<path id="c06" d="m17,6h-1v-1h1v-1h1v1h-1z"/>
 	<path id="c07" d="m13,3h-1v-3h1z"/>
+	<mask id="symbol" maskUnits="userSpaceOnUse" x="0" y="0" width="26" height="12">
+		<use href="#c01" fill="#fff"/>
+		<use href="#c02" fill="#000"/>
+		<use href="#c03" fill="#fff"/>
+		<use href="#c04" fill="#fff"/>
+		<use href="#c05" fill="#fff"/>
+		<use href="#c06" fill="#fff"/>
+		<use href="#c07" fill="#fff"/>
+	</mask>
 </defs>
-<path fill="#fff" d="M0,0V16H90V0Z"/>
 <g transform="matrix(1,0,0,1,2,2)">
-	<use href="#c01"/>
-	<use href="#c02" fill="#fff"/>
-	<use href="#c03"/>
-	<use href="#c04"/>
-	<use href="#c05"/>
-	<use href="#c06"/>
-	<use href="#c07"/>
+	<rect width="26" height="12" mask="url(#symbol)"/>
 </g>
 
 <!-- Colored contours. -->
