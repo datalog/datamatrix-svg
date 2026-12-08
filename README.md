@@ -1,4 +1,9 @@
-<a href="https://datalog.github.io/demo/datamatrix-svg/"><img src="img/find-joy-in-creating.svg" alt="Data Matrix SVG contours" width="100%"></a>
+<a href="https://datalog.github.io/demo/datamatrix-svg/">
+	<picture>
+		<source media="(prefers-color-scheme: dark)" srcset="img/find-joy-in-creating-dark.svg">
+		<img src="img/find-joy-in-creating.svg" alt="Data Matrix SVG contours" width="100%">
+	</picture>
+</a>
 
 # Data Matrix generator [![LICENSE](img/license.svg)](/LICENSE)
 
